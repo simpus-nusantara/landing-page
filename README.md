@@ -1,4 +1,12 @@
-# SIMPUS Nusantara — Landing Page
+<p align="center">
+  <img src="assets/img/Maskot%20Simpus%20Nusantara%20Ceria.png" alt="Maskot SIMPUS Nusantara: karakter anak muda bertopi dan berjaket hijau tosca, mengacungkan jempol sambil membawa laptop" width="280">
+</p>
+
+<h1 align="center">SIMPUS Nusantara — Landing Page</h1>
+
+<p align="center"><b>Aplikasi SIMPUS Open Source, dibangun bersama untuk puskesmas Indonesia.</b></p>
+
+---
 
 Repositori ini berisi **situs perkenalan (landing page) SIMPUS Nusantara**: sistem informasi puskesmas open source yang dibangun bersama puskesmas, Dinkes, kampus, dan pengembang dari seluruh Indonesia.
 
