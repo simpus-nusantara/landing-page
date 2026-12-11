@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMPUS Nusantara — SIMPUS Open Source, Dibangun Bersama untuk Puskesmas</title>
+  <meta name="description" content="SIMPUS Nusantara: sistem informasi puskesmas open source yang dibangun bersama puskesmas, Dinkes, kampus, dan pengembang. Pakai gratis (Versi Umum) atau siap pakai di server kami (Versi Premium), terintegrasi BPJS P-Care, Antrean Mobile JKN, SATUSEHAT, ASIK, dan Dashboard Dinkes gratis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Langsung ke konten</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="SIMPUS Nusantara, ke atas">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      SIMPUS Nusantara
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+      <a href="#opensource">Open Source</a>
+      <a href="#integrasi">Fitur &amp; Integrasi</a>
+      <a href="#versi">Umum &amp; Premium</a>
+      <a href="#dinkes">Untuk Dinkes</a>
+      <a href="#mitra">Komunitas</a>
+      <a class="btn btn-primary nav-cta" href="#kontak">Jadwalkan Demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="pill">Open source · Dibangun bersama komunitas · Untuk Dinkes &amp; Puskesmas</p>
+        <h1>SIMPUS open source, dibangun bersama untuk puskesmas Indonesia.</h1>
+        <p class="lead">Satu sistem untuk puskesmas dari Aceh sampai Papua, dikembangkan terbuka oleh puskesmas, Dinkes, kampus, dan pengembang dari seluruh Nusantara. Kodenya bisa dilihat dan dikembangkan siapa saja, komunitas bebas mengusulkan fitur, dan data kesehatan warga tetap milik puskesmas. Pakai gratis dengan Versi Umum, atau pilih Versi Premium untuk mendapat support tim dan prioritas update. Tersedia juga kerja sama dengan developer lokal untuk implementasi di wilayah Anda.</p>
+        <div class="btn-row">
+          <!-- TODO: ganti href dengan URL repositori publik (GitHub/GitLab) -->
+          <a class="btn btn-accent" href="#opensource">Lihat Kode &amp; Ikut Berkontribusi</a>
+          <a class="btn btn-ghost-light" href="#kontak">Jadwalkan Demo untuk Dinkes</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">6</div><div class="stat-label">Dinas Kesehatan mitra</div></div>
+        <div class="stat"><div class="stat-num">42+</div><div class="stat-label">Puskesmas aktif</div></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Data &amp; hak pakai milik puskesmas</div></div>
+        <div class="stat"><div class="stat-num">Rp 0</div><div class="stat-label">Dashboard Dinkes</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <strong>Terintegrasi:</strong>
+      <span>BPJS P-Care</span><span>Antrean Mobile JKN</span><span>SATUSEHAT</span><span>ASIK</span><span>WhatsApp</span>
+    </div>
+  </div>
+
+  <!-- OPEN SOURCE -->
+  <section id="opensource" class="section section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Open Source · Gotong Royong Digital</p>
+        <h2>Dibangun terbuka, oleh banyak tangan, untuk layanan kesehatan primer.</h2>
+        <p class="sub">SIMPUS Nusantara lahir dari kebutuhan nyata puskesmas dan terus tumbuh lewat masukan mereka. Open source berarti Anda bisa memeriksa cara data dikelola, belajar darinya, dan ikut memperbaikinya. Setiap perbaikan dari satu daerah bisa dipakai puskesmas lain di seluruh Indonesia.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">Transparan</span>
+          <h3>Kode bisa diperiksa siapa saja</h3>
+          <ul class="list">
+            <li>Dinkes, auditor, dan kampus bisa menelusuri cara data pasien diproses</li>
+            <li>Tidak ada kotak hitam, tidak ada ketergantungan pada satu vendor</li>
+            <li>Roadmap dan catatan perubahan dibuka untuk publik</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Kolaboratif</span>
+          <h3>Setiap orang bisa berkontribusi</h3>
+          <ul class="list">
+            <li><b>Nakes &amp; pengelola SIMPUS:</b> usulkan fitur dan laporkan bug dari lapangan</li>
+            <li><b>Developer &amp; mahasiswa:</b> kirim perbaikan kode, modul, atau integrasi baru</li>
+            <li><b>Penulis &amp; pengajar:</b> bantu dokumentasi, panduan, dan terjemahan</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Berkelanjutan</span>
+          <h3>Dari daerah, kembali ke semua daerah</h3>
+          <ul class="list">
+            <li>Perbaikan dan fitur baru masuk ke kode yang sama dan bisa dipakai semua puskesmas</li>
+            <li>Biaya layanan Premium membantu membiayai tim pengelola, server, dan support</li>
+            <li>Siapa pun tetap bisa memakai Versi Umum secara gratis</li>
+          </ul>
+        </article>
+      </div>
+      <div class="split-text" style="margin-top:32px">
+        <h3>Butuh fitur baru? Usulkan, dan komunitas ikut menentukan.</h3>
+        <ol class="numbered">
+          <li><b>Usulkan</b> — puskesmas, Dinkes, atau siapa saja membuka usulan fitur secara terbuka.</li>
+          <li><b>Bahas bersama</b> — komunitas memberi masukan dan dukungan untuk menentukan prioritas.</li>
+          <li><b>Dikerjakan</b> — oleh tim pengelola, developer lokal, atau kontributor yang berminat.</li>
+          <li><b>Dirilis untuk semua</b> — fitur masuk ke kode yang sama dan bisa dipakai seluruh puskesmas.</li>
+        </ol>
+      </div>
+      <p class="note"><b>Mulai dari mana?</b> Cari isu bertanda <i>good first issue</i>, baca panduan kontribusi, lalu kirim <i>pull request</i> pertama Anda. Belum bisa menulis kode? Laporkan bug, uji fitur di puskesmas Anda, atau perbaiki dokumentasi. Semuanya berarti. <!-- TODO: tautkan ke repositori publik, CONTRIBUTING.md, dan nama lisensi --></p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#mitra">Gabung Komunitas</a>
+        <a class="btn btn-outline" href="#faq">Pertanyaan tentang Lisensi</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASET -->
+  <section id="aset" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Milik Puskesmas</p>
+        <h2>Open source berarti puskesmas punya kendali penuh atas sistemnya.</h2>
+        <p class="sub">Sistem informasi puskesmas menyimpan data kesehatan seluruh warga. Dengan kode terbuka, puskesmas tidak bergantung pada satu vendor dan tetap bisa memakai, memeriksa, dan mengembangkan sistemnya sendiri.</p>
+      </div>
+      <div class="table-card">
+        <table class="compare">
+          <thead>
+            <tr><th scope="col"><span class="sr-only">Aspek</span></th><th scope="col">Aplikasi tertutup berbayar sewa</th><th scope="col" class="hl">SIMPUS Nusantara</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hak pakai &amp; kode</th><td data-label="Model sewa">Aplikasi tertutup, berhenti bayar berarti berhenti pakai</td><td data-label="SIMPUS Nusantara">Kode open source: bebas dipelajari, dipakai, dan dikembangkan bersama. Versi Umum gratis selamanya</td></tr>
+            <tr><th scope="row">Anggaran terlambat cair</th><td data-label="Model sewa">Aplikasi bisa diblokir</td><td data-label="SIMPUS Nusantara">Tidak diblokir. Paling jauh turun ke Versi Umum, data tetap utuh</td></tr>
+            <tr><th scope="row">Lokasi server</th><td data-label="Model sewa">Server vendor tanpa opsi mandiri</td><td data-label="SIMPUS Nusantara">Server kami (tinggal pakai), server mandiri (Versi Umum), atau server Pemda jika wajib SPBE</td></tr>
+            <tr><th scope="row">Berhenti berlangganan</th><td data-label="Model sewa">Mulai dari nol di sistem baru</td><td data-label="SIMPUS Nusantara">Tetap jalan dengan Versi Umum, tanpa migrasi</td></tr>
+            <tr><th scope="row">Arah pengembangan</th><td data-label="Model sewa">Ditentukan sepihak oleh vendor</td><td data-label="SIMPUS Nusantara">Dibahas terbuka bersama Dinkes, puskesmas, dan komunitas, dengan mutu dijaga tim pengelola</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRASI -->
+  <section id="integrasi" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Fitur unggulan · Integrasi</p>
+        <h2>Input sekali, terkirim ke BPJS dan Kemenkes.</h2>
+        <p class="sub">Puskesmas wajib menjalankan RME yang terhubung ke SATUSEHAT, sambil tetap melayani peserta JKN. SIMPUS Nusantara menjadi satu pintu pencatatan supaya nakes tidak mengetik data yang sama berulang kali.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="tag">BPJS Kesehatan</span>
+          <h3>Bridging P-Care</h3>
+          <ul class="list">
+            <li>Validasi kepesertaan JKN saat pendaftaran</li>
+            <li>Kunjungan, diagnosa, &amp; tindakan terkirim otomatis</li>
+            <li>Rujukan online dan data pelayanan FKTP</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">BPJS Kesehatan</span>
+          <h3>Antrean Online Mobile JKN</h3>
+          <ul class="list">
+            <li>Pasien ambil nomor antrean dari aplikasi Mobile JKN</li>
+            <li>Antrean langsung masuk ke loket &amp; poli SIMPUS</li>
+            <li>Status panggilan &amp; jadwal dokter tersinkron</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Kemenkes</span>
+          <h3>SATUSEHAT</h3>
+          <ul class="list">
+            <li>Kirim RME: kunjungan, diagnosa, obat, observasi</li>
+            <li>Format standar FHIR sesuai ketentuan Kemenkes</li>
+            <li>Riwayat bisa dilihat pasien di SATUSEHAT Mobile</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Kemenkes</span>
+          <h3>ASIK · Cek Kesehatan Gratis</h3>
+          <ul class="list">
+            <li>Single entry hasil CKG ke aplikasi ASIK</li>
+            <li>Tanpa pencatatan ganda oleh nakes</li>
+            <li>Data layanan luar gedung ikut terekap</li>
+          </ul>
+        </article>
+      </div>
+      <div class="roadmap">
+        <div class="roadmap-text">
+          <h3>Peta jalan integrasi program Kemenkes</h3>
+          <p>Mengikuti arah simplifikasi aplikasi Kemenkes ke ekosistem SATUSEHAT, sehingga pencatatan program tidak perlu diketik ulang.</p>
+        </div>
+        <div class="chips">
+          <span class="chip"><b>SITB</b> · Tuberkulosis</span>
+          <span class="chip"><b>SIHA</b> · HIV/AIDS &amp; IMS</span>
+          <span class="chip"><b>SMILE</b> · Logistik obat &amp; vaksin</span>
+          <span class="chip"><b>SATUSEHAT–SIAK</b> · Akta kelahiran</span>
+          <span class="chip"><b>PIS-PK &amp; KIA</b> · Program prioritas Dinkes</span>
+        </div>
+      </div>
+      <div class="compliance" aria-label="Kepatuhan regulasi dan keamanan data">
+        <div class="compliance-head">
+          <h3>Siap regulasi &amp; keamanan Rekam Medis Elektronik</h3>
+          <p class="muted">Dirancang memenuhi standar pelayanan kesehatan primer nasional dan perlindungan data pasien.</p>
+        </div>
+        <div class="compliance-items">
+          <div class="compliance-item"><b>Permenkes No. 24/2022</b><span>Struktur RME, riwayat kunjungan, &amp; retensi data sesuai regulasi Kemenkes</span></div>
+          <div class="compliance-item"><b>Standar FHIR &amp; BPJS</b><span>Format data terstandar untuk SATUSEHAT, ASIK, P-Care, &amp; Mobile JKN</span></div>
+          <div class="compliance-item"><b>Kesiapan PSE &amp; Server Lokal</b><span>Pusat data berada di Indonesia dengan enkripsi &amp; backup otomatis</span></div>
+          <div class="compliance-item"><b>Kontrol Akses &amp; Audit</b><span>Hak akses per peran nakes dan catatan riwayat perubahan rekam medis</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERSI -->
+  <section id="versi" class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Umum &amp; Premium</p>
+        <h2>Versi Umum untuk semua. Versi Premium untuk yang ingin tinggal pakai.</h2>
+        <p class="sub">Kode dan modul inti sama di kedua versi, dan keduanya open source. Yang berbeda adalah layanannya: server terkelola, support dari tim, dan prioritas update. Biaya layanan Premium juga membantu membiayai tim pengelola agar pengembangan terbuka ini terus berjalan untuk seluruh puskesmas di Indonesia.</p>
+      </div>
+
+      <div class="grid grid-3 plans">
+        <article class="card plan">
+          <div>
+            <h3>Versi Umum</h3>
+            <p class="muted">Untuk puskesmas atau Dinkes dengan tim IT sendiri.</p>
+          </div>
+          <div class="price"><span class="price-label">Biaya penggunaan</span><span class="price-big">Gratis</span><span class="muted"> · dikelola mandiri</span></div>
+          <ul class="list">
+            <li>Semua modul inti pelayanan</li>
+            <li>Rilis fitur umum setiap 6 bulan (+ <i>hotfix</i> regulasi &amp; keamanan darurat)</li>
+            <li>Instal &amp; kelola server secara mandiri</li>
+            <li>Dukungan lewat panduan &amp; forum komunitas</li>
+            <li>Kode open source: bebas dipelajari, disesuaikan, dan dikontribusikan kembali</li>
+          </ul>
+          <a class="btn btn-outline" href="#kontak">Minta Paket Versi Umum</a>
+        </article>
+
+        <article class="card plan plan-featured">
+          <span class="badge">Siap pakai + Dashboard Dinkes</span>
+          <div>
+            <h3>Versi Premium</h3>
+            <p class="muted">Untuk puskesmas &amp; BLUD yang ingin fokus melayani pasien.</p>
+          </div>
+          <div class="price">
+            <span class="price-label">Biaya layanan terkelola</span>
+            <span class="price-big">Rp 700.000</span><span class="muted"> /bulan per puskesmas</span>
+            <span class="price-note">Onboarding &amp; migrasi awal mulai Rp 2.500.000 sekali bayar · Gratis uji coba paralel 30 hari</span>
+          </div>
+          <ul class="list">
+            <li>Semua yang ada di Versi Umum</li>
+            <li><b>Update berkala prioritas</b>, pembaruan fitur &amp; regulasi lebih cepat</li>
+            <li><b>Full support</b> resmi via WhatsApp, email, telepon</li>
+            <li><b>Di-deploy di server kami</b> agar tinggal pakai (opsi <i>managed server</i> Pemda jika wajib SPBE)</li>
+            <li>Bridging BPJS &amp; SATUSEHAT disiapkan &amp; dipantau tim kami</li>
+            <li><b>Terhubung gratis ke dashboard Dinkes</b> untuk monitoring laporan puskesmas</li>
+            <li>Onboarding, migrasi data, &amp; pelatihan staf, user tak terbatas</li>
+          </ul>
+          <a class="btn btn-primary" href="#kontak">Ajukan Uji Coba 30 Hari</a>
+        </article>
+
+        <article class="card plan plan-soft">
+          <div>
+            <h3>Dashboard Dinkes</h3>
+            <p class="muted">Untuk Dinas Kesehatan kabupaten/kota.</p>
+          </div>
+          <div class="price"><span class="price-label">Biaya</span><span class="price-big">Rp 0</span><span class="muted"> · gratis untuk Dinkes</span></div>
+          <ul class="list">
+            <li>Monitoring laporan semua puskesmas Premium di wilayah</li>
+            <li>Rekap kunjungan, 10 besar penyakit, &amp; stok obat real-time</li>
+            <li>Laporan bulanan &amp; program tanpa rekap manual</li>
+            <li>Akses akun Dinkes gratis tanpa biaya lisensi</li>
+          </ul>
+          <a class="btn btn-outline" href="#dinkes">Pelajari Dashboard Dinkes</a>
+        </article>
+      </div>
+
+      <div class="table-card spaced">
+        <table class="compare">
+          <thead>
+            <tr><th scope="col">Perbandingan</th><th scope="col">Versi Umum</th><th scope="col" class="hl">Versi Premium</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Biaya</th><td data-label="Versi Umum">Gratis, tanpa biaya lisensi</td><td data-label="Versi Premium">Rp 700.000/bulan per puskesmas (onboarding &amp; migrasi awal mulai Rp 2.500.000 sekali bayar)</td></tr>
+            <tr><th scope="row">Modul inti (pendaftaran, RME, farmasi, kasir, laporan)</th><td data-label="Versi Umum">Ada</td><td data-label="Versi Premium">Ada</td></tr>
+            <tr><th scope="row">Jadwal update</th><td data-label="Versi Umum">Setiap 6 bulan (+ <i>hotfix</i> darurat keamanan/regulasi)</td><td data-label="Versi Premium">Update berkala prioritas</td></tr>
+            <tr><th scope="row">Server &amp; deployment</th><td data-label="Versi Umum">Instal &amp; kelola mandiri di server sendiri</td><td data-label="Versi Premium">Di-deploy di server kami, tinggal pakai (opsi <i>managed</i> server Pemda bila wajib SPBE)</td></tr>
+            <tr><th scope="row">Bridging BPJS P-Care, Mobile JKN, SATUSEHAT, ASIK</th><td data-label="Versi Umum">Konfigurasi mandiri</td><td data-label="Versi Premium">Disiapkan &amp; dipantau tim kami</td></tr>
+            <tr><th scope="row">Terhubung ke dashboard Dinkes</th><td data-label="Versi Umum">Tidak otomatis (bagian dari layanan Premium)</td><td data-label="Versi Premium">Ya, gratis dan otomatis</td></tr>
+            <tr><th scope="row">Dukungan</th><td data-label="Versi Umum">Forum komunitas &amp; Klinik Bug</td><td data-label="Versi Premium">Full support resmi WhatsApp, email, telepon</td></tr>
+            <tr><th scope="row">Lisensi &amp; kode</th><td data-label="Versi Umum">Open source: bebas dipelajari, diubah, dan disebarkan sesuai lisensi</td><td data-label="Versi Premium">Kode open source yang sama + layanan terkelola tim pengelola</td></tr>
+            <tr><th scope="row">Pengendali data pasien</th><td data-label="Versi Umum">Puskesmas/Dinkes, termasuk keamanan server</td><td data-label="Versi Premium">Puskesmas/Dinkes, server dijaga tim kami</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIGRASI -->
+  <section id="migrasi" class="section section-white">
+    <div class="wrap">
+      <div class="migrasi-head">
+        <div class="section-head">
+          <p class="eyebrow">Migrasi tanpa risiko</p>
+          <h2>Pindah dari sistem lama tanpa kehilangan riwayat pasien.</h2>
+          <p class="sub">Data pasien, riwayat kunjungan, dan stok obat dipindahkan oleh tim kami, termasuk dari aplikasi SIMPUS lain yang sedang Anda pakai.</p>
+        </div>
+        <aside class="guarantee">
+          <strong>Jaminan migrasi</strong>
+          <p>Data pasien, kunjungan, dan obat pindah lengkap dan lolos pencocokan paralel sebelum biaya bulanan berjalan.</p>
+        </aside>
+      </div>
+      <ol class="grid grid-4 steps">
+        <li class="card step"><span class="step-num">1</span><h3>Audit data lama</h3><p class="muted">Kami petakan data pasien, riwayat kunjungan, master obat, dan pengguna di sistem lama.</p></li>
+        <li class="card step"><span class="step-num">2</span><h3>Uji coba paralel</h3><p class="muted">Satu puskesmas memakai dua sistem bersamaan selama masa uji coba 30 hari.</p></li>
+        <li class="card step"><span class="step-num">3</span><h3>Pindah serentak</h3><p class="muted">Seluruh data dipindah dalam satu akhir pekan, lalu dicocokkan bersama petugas.</p></li>
+        <li class="card step"><span class="step-num">4</span><h3>Pendampingan</h3><p class="muted">Pelatihan staf dan pendampingan di lokasi sampai pelayanan berjalan lancar.</p></li>
+      </ol>
+      <p class="note"><b>Waktu terbaik untuk pindah:</b> saat daerah menyusun anggaran tahun depan atau melalui pengadaan BLUD puskesmas. Hubungi kami sebelum kontrak sistem lama diperpanjang.</p>
+    </div>
+  </section>
+
+  <!-- FITUR -->
+  <section id="fitur" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Fitur</p>
+        <h2>Dari loket pendaftaran sampai laporan bulanan.</h2>
+        <p class="sub">Alur pelayanan puskesmas lengkap dalam satu aplikasi web, bisa dibuka dari komputer maupun ponsel.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Pendaftaran &amp; Data Keluarga</h3><p class="muted">Registrasi pasien baru dan lama, cek kepesertaan BPJS, riwayat kunjungan, dan data per keluarga.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6M18 15l3 3-3 3"/></svg></div><h3>Antrian, Web Kiosk &amp; WA</h3><p class="muted">Display antrian per poli, mode anjungan Web Kiosk mandiri, pengingat WhatsApp ke pasien, dan jadwal dokter.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h4"/></svg></div><h3>Rekam Medis Elektronik</h3><p class="muted">Rawat jalan, UGD, rawat inap, laboratorium, KIA/imunisasi, SOAP, diagnosa ICD-10, dan resep digital ke farmasi.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7zM8.5 8.5l7 7"/></svg></div><h3>Farmasi &amp; Stok Obat</h3><p class="muted">Resep masuk otomatis, mutasi gudang ke apotek, dan peringatan stok menipis.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 7h20v12H2zM2 11h20M6 15h4"/></svg></div><h3>Kasir &amp; Billing</h3><p class="muted">Tagihan terbentuk otomatis dari layanan, pembayaran multi-metode, dan laporan keuangan.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div><h3>Laporan &amp; Dashboard</h3><p class="muted">Dashboard real-time, laporan kunjungan, 10 besar penyakit, dan tren layanan puskesmas.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Bridging BPJS</h3><p class="muted">P-Care, validasi kepesertaan, dan antrean online dari aplikasi Mobile JKN.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3>SATUSEHAT Kemenkes</h3><p class="muted">Kirim data RME ke platform SATUSEHAT sesuai standar Kementerian Kesehatan.</p></article>
+        <article class="card feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Cek Kesehatan Gratis (ASIK)</h3><p class="muted">Hasil pemeriksaan CKG terhubung dengan aplikasi ASIK tanpa input dua kali.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKOSISTEM -->
+  <section id="ekosistem" class="section section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Ekosistem Produk</p>
+        <h2>Bukan sekadar aplikasi loket, tumbuh menjadi ekosistem layanan kesehatan daerah.</h2>
+        <p class="sub">Dikembangkan bertahap dari sistem inti puskesmas hingga menjangkau kader Posyandu/Pustu, tenaga kesehatan, dan pasien—selaras dengan arah Integrasi Layanan Primer (ILP).</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">Fase 1 · Tersedia Saat Ini</span>
+          <h3>SIMPUS Inti, Kiosk, &amp; Dinkes</h3>
+          <ul class="list">
+            <li>RME lengkap: Rawat Jalan, UGD, Rawat Inap, Lab, KIA/Imunisasi, Farmasi, &amp; Kasir</li>
+            <li>Display antrian poli, mode anjungan Web Kiosk tablet/PC, &amp; notifikasi WA</li>
+            <li>Bridging BPJS P-Care, Antrean Mobile JKN, SATUSEHAT, &amp; ASIK</li>
+            <li>Dashboard Dinkes gratis untuk monitoring laporan puskesmas Premium</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag tag-warn">Fase 2 · Dalam Pengembangan</span>
+          <h3>Posyandu/Pustu &amp; Akademi Nakes</h3>
+          <ul class="list">
+            <li><b>Nusantara Posyandu &amp; Pustu:</b> aplikasi web ringan (PWA) untuk kader desa mencatat KIA, imunisasi, balita/stunting, &amp; Posbindu</li>
+            <li>Data layanan luar gedung langsung tersinkron ke SIMPUS &amp; Dashboard Dinkes (ILP)</li>
+            <li><b>Pusat Belajar Mandiri Nakes:</b> video panduan singkat &amp; sertifikasi mandiri untuk staf puskesmas dan mitra lokal</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag tag-soft">Fase 3 · Ekspansi Ekosistem</span>
+          <h3>Portal Pasien &amp; Edisi Klinik</h3>
+          <ul class="list">
+            <li><b>Portal / Aplikasi Pasien:</b> pendaftaran kunjungan mandiri bagi pasien umum (non-BPJS), kartu keluarga digital, &amp; pengingat kontrol</li>
+            <li><b>Edisi Klinik Pratama &amp; Praktik Mandiri:</b> memakai sistem inti yang sama untuk faskes swasta</li>
+            <li>Dukungan paket perangkat keras pendukung (anjungan kiosk &amp; printer) lewat mitra daerah</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DINKES -->
+  <section id="dinkes" class="section">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="eyebrow">Untuk Dinas Kesehatan</p>
+        <h2>Dashboard Dinkes gratis. Data puskesmas mengalir sendiri.</h2>
+        <p class="sub">Puskesmas Versi Premium otomatis terhubung ke dashboard Dinkes secara gratis. Dinkes langsung memantau laporan kunjungan, 10 besar penyakit, stok obat, dan capaian program tanpa sinkronisasi dan tanpa rekap manual.</p>
+        <ol class="numbered">
+          <li><b>Daftarkan Dinkes</b> — akun dashboard dibuat tanpa biaya.</li>
+          <li><b>Puskesmas memakai Versi Premium</b> — di-deploy di server kami, termasuk migrasi &amp; pelatihan.</li>
+          <li><b>Pantau real-time</b> — laporan seluruh puskesmas Premium dalam satu layar.</li>
+        </ol>
+        <div class="callout"><b>Insentif komitmen kabupaten:</b> Dinkes dengan minimal 5 puskesmas Premium di wilayahnya mendapat prioritas pendampingan implementasi dan penyesuaian laporan kebutuhan daerah.</div>
+      </div>
+      <div class="dash" role="img" aria-label="Ilustrasi tampilan dashboard Dinkes">
+        <div class="dash-head"><b>Dashboard Dinkes Kab. Nusantara</b><span>Diperbarui real-time</span></div>
+        <div class="dash-kpis">
+          <div><span>Puskesmas</span><b>14</b></div>
+          <div><span>Kunjungan hari ini</span><b>1.284</b></div>
+          <div><span>Stok obat kritis</span><b class="warn">2</b></div>
+        </div>
+        <div class="dash-label">Kunjungan per puskesmas</div>
+        <div class="bars">
+          <div class="bar"><span>PKM Sukamaju</span><i><em data-w="86"></em></i></div>
+          <div class="bar"><span>PKM Harapan Baru</span><i><em data-w="72"></em></i></div>
+          <div class="bar"><span>PKM Mekar Sari</span><i><em data-w="61"></em></i></div>
+          <div class="bar"><span>PKM Cendana</span><i><em data-w="48"></em></i></div>
+          <div class="bar"><span>PKM Banyu Biru</span><i><em data-w="35"></em></i></div>
+        </div>
+        <p class="dash-note">Ilustrasi tampilan dengan data simulasi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MITRA -->
+  <section id="mitra" class="section section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Mitra &amp; Komunitas</p>
+        <h2>Dibangun bersama, didampingi oleh developer di daerah Anda.</h2>
+        <p class="sub">SIMPUS Nusantara dirintis dan dikoordinasikan PT Mitra Bestari Teknologi, lalu dikembangkan terbuka bersama komunitas pengelola SIMPUS, kampus, developer, dan mitra implementasi lokal.</p>
+      </div>
+      <div class="split mitra">
+        <div class="mitra-card">
+          <h3>Developer Lokal: Bangun dan Dampingi SIMPUS di Daerahmu</h3>
+          <p>Untuk developer, konsultan IT lokal, kampus, dan pegiat kesehatan digital yang ingin memasang dan mendampingi SIMPUS Nusantara di daerahnya sendiri.</p>
+          <ul class="list list-light">
+            <li>Peluang usaha dan kerja di daerah sendiri lewat layanan implementasi</li>
+            <li>Bagi hasil layanan Premium, jasa migrasi, &amp; pelatihan di wilayah dampingan</li>
+            <li>Pelatihan &amp; sertifikasi implementor, plus pengalaman di proyek kesehatan nasional</li>
+            <li>Akses dukungan teknis langsung ke tim pengelola</li>
+            <li>Jalur menjadi kontributor inti dan tercantum di direktori mitra resmi</li>
+          </ul>
+          <a class="btn btn-accent" href="https://wa.me/6289699935552">Daftar Jadi Mitra</a>
+        </div>
+        <div class="grid grid-2 community">
+          <article class="card"><h3>Forum Komunitas</h3><p class="muted">Tanya jawab antarpengelola SIMPUS dari berbagai daerah.</p></article>
+          <article class="card"><h3>Klinik Bug &amp; Usulan Fitur</h3><p class="muted">Laporkan masalah dan usulkan fitur secara terbuka, lalu pantau perkembangannya.</p></article>
+          <article class="card"><h3>Panduan Terbuka</h3><p class="muted">Dokumentasi instalasi, penggunaan, dan bridging untuk semua orang.</p></article>
+          <article class="card"><h3>Peta Pengguna</h3><p class="muted">Lihat puskesmas dan Dinkes yang sudah memakai SIMPUS Nusantara.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <div class="wrap">
+      <p>Telah bersosialisasi dan bekerja bersama</p>
+      <div class="logo-row">
+        <span>Dinkes Aceh Jaya</span><span>Dinkes Aceh Tamiang</span><span>Dinkes Seruyan</span><span>Dinkes Kab. Bandung Barat</span><span>Dinkes Kab. Garut</span><span>Dinkes Kab. Lombok Timur</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="wrap narrow">
+      <h2 class="center">Pertanyaan yang sering diajukan</h2>
+      <div class="faq">
+        <details open>
+          <summary>Apa beda Versi Umum dan Versi Premium?</summary>
+          <p>Kode dan modul intinya sama, dan keduanya open source. Versi Umum gratis dipakai dengan instalasi mandiri dan rilis fitur setiap 6 bulan (serta <i>hotfix</i> keamanan/regulasi darurat). Versi Premium di-deploy di server kami sehingga tinggal pakai, mendapat layanan support penuh, update berkala prioritas, bridging BPJS dan SATUSEHAT yang disiapkan tim kami, serta akses gratis ke dashboard Dinkes.</p>
+        </details>
+        <details>
+          <summary>Kalau open source, kenapa ada Versi Premium berbayar?</summary>
+          <p>Yang dibayar adalah layanannya, bukan kodenya: server terkelola, support resmi, migrasi, dan pelatihan. Biaya ini juga membantu membiayai tim pengelola yang merawat proyek. Kodenya tetap terbuka dan perbaikannya ikut tersedia untuk Versi Umum pada jadwal rilis 6 bulanan.</p>
+        </details>
+        <details>
+          <summary>Bagaimana jika anggaran terlambat cair?</summary>
+          <p>Aplikasi tidak diblokir. Paling jauh puskesmas turun ke Versi Umum dan seluruh data tetap utuh.</p>
+        </details>
+        <details>
+          <summary>Bisakah pindah dari aplikasi SIMPUS lain?</summary>
+          <p>Bisa. Tim kami memindahkan data pasien, riwayat kunjungan, dan master obat dari sistem lama, didahului uji coba paralel 30 hari.</p>
+        </details>
+        <details>
+          <summary>Apakah kode SIMPUS Nusantara boleh dipelajari dan diubah?</summary>
+          <p>Boleh. SIMPUS Nusantara adalah proyek open source: kode dapat dipelajari, dipakai, dan dikembangkan sesuai ketentuan lisensi yang tercantum di repositori. Perubahan yang berguna bagi banyak puskesmas sangat kami harapkan lewat <i>pull request</i>, agar manfaatnya dirasakan semua daerah. Untuk menjaga keamanan data dan integrasi nasional, perubahan yang masuk ke rilis resmi ditinjau oleh tim pengelola. <!-- TODO: cantumkan nama lisensi dan tautan teks lisensinya --></p>
+        </details>
+        <details>
+          <summary>Bagaimana cara meminta fitur baru?</summary>
+          <p>Buka usulan fitur secara terbuka di repositori atau forum komunitas. Usulan dibahas bersama pengguna lain, lalu dikerjakan oleh tim pengelola, developer lokal, atau kontributor. Fitur yang selesai dirilis ke kode yang sama sehingga dapat dipakai semua puskesmas. Pengguna Premium mendapat prioritas dalam jadwal update. <!-- TODO: tautkan ke issue tracker/forum --></p>
+        </details>
+        <details>
+          <summary>Bagaimana cara ikut berkontribusi?</summary>
+          <p>Siapa pun bisa ikut: melaporkan bug, mengusulkan fitur, menguji di puskesmas, menulis dokumentasi, menerjemahkan, atau mengirim kode. Mulailah dari isu bertanda <i>good first issue</i> di repositori, atau sapa kami di forum komunitas.</p>
+        </details>
+        <details>
+          <summary>Apakah Dinkes harus membayar dashboard?</summary>
+          <p>Tidak. Dashboard Dinkes gratis dan menampilkan laporan puskesmas Versi Premium di wilayahnya.</p>
+        </details>
+        <details>
+          <summary>Siapa yang bertanggung jawab atas data pasien?</summary>
+          <p>Puskesmas atau Dinkes tetap menjadi pengendali data. Pada Versi Umum, keamanan server menjadi tanggung jawab pengelola sendiri. Pada Versi Premium, aplikasi di-deploy dan dijaga di server kami di dalam negeri dengan backup otomatis (tersedia juga opsi <i>managed deployment</i> di server Pemda jika diwajibkan aturan SPBE daerah).</p>
+        </details>
+        <details>
+          <summary>Bagaimana cara menjadi mitra implementasi?</summary>
+          <p>Hubungi kami lewat WhatsApp. Calon mitra (developer, konsultan IT, atau kampus lokal) mengikuti pelatihan dan sertifikasi, lalu mendampingi puskesmas di wilayahnya dengan skema bagi hasil layanan Premium.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="kontak" class="cta-section">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Sedang menyusun anggaran SIMPUS tahun depan?</h2>
+          <p>Demo gratis 30 menit untuk Dinkes dan puskesmas. Kami bantu hitung biaya layanan, rencana migrasi, dan jadwal implementasi untuk satu kabupaten.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-accent" href="https://wa.me/6289699935552">Chat WhatsApp</a>
+          <a class="btn btn-ghost-light" href="mailto:info@kliksimpus.com">info@kliksimpus.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          SIMPUS Nusantara
+        </a>
+        <p>SIMPUS open source untuk puskesmas dari Aceh sampai Papua. Dibangun bersama, milik puskesmas.</p>
+        <a class="btn btn-accent" href="https://wa.me/6289699935552">Chat WhatsApp</a>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Produk</h4><a href="#opensource">Open Source</a><a href="#versi">Versi Umum</a><a href="#versi">Versi Premium</a><a href="#migrasi">Migrasi</a><a href="#dinkes">Dashboard Dinkes</a><a href="#fitur">Fitur</a><a href="#ekosistem">Ekosistem Produk</a></div>
+        <div><h4>Integrasi</h4><a href="#integrasi">BPJS P-Care</a><a href="#integrasi">Antrean Mobile JKN</a><a href="#integrasi">SATUSEHAT</a><a href="#integrasi">ASIK · CKG</a></div>
+        <div><h4>Sumber Daya</h4><a href="#fitur">Alur Fitur</a><a href="#versi">Paket Versi Umum</a><a href="#mitra">Program Mitra</a><a href="#faq">FAQ &amp; Lisensi</a><a href="#kontak">Minta Demo</a></div>
+        <div><h4>Kontak</h4><a href="https://wa.me/6289699935552">+62 896-9993-5552</a><a href="mailto:info@kliksimpus.com">info@kliksimpus.com</a><a href="https://www.youtube.com/@kliksimpus">YouTube @kliksimpus</a><span>Sentra Pengembangan Teknologi RME Klikmedis, Kab. Bandung Barat</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Kontributor SIMPUS Nusantara. Proyek open source yang dikoordinasikan PT Mitra Bestari Teknologi. <!-- TODO: tambahkan nama lisensi --></span>
+      <div class="legal"><a href="#dinkes">Keamanan Data</a><a href="#versi">Skema Layanan</a><a href="#faq">Ketentuan Lisensi</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/6289699935552" class="wa-float" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
