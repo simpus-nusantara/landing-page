@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poli dan Unit — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/poli.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Data Master / Poli dan Unit</p>
+        <h1>Poli dan Unit</h1>
+        <p class="lead">Poli pelayanan dan unit penunjang tempat kunjungan pasien dilayani.</p>
+
+        <p>Setiap kunjungan pasien dicatat ke sebuah poli. Poli juga menentukan awalan nomor antrean dan terhubung ke gudang obat.</p>
+        <ol class="langkah"><li><b>Buka Master Poli</b>Buka <b>Menu Aplikasi → Konfigurasi</b> → <b>Master Poli</b>.</li><li><b>Tambah poli</b>Klik <b>Tambah Data</b>.</li><li><b>Isi nama dan antrean</b>Isi <b>Nama Poli / Unit</b> dan <b>Awalan Nomor Antrean</b> berupa satu huruf. Misalnya A untuk Poli Umum, sehingga nomor antrean menjadi A001.</li><li><b>Isi kode BPJS</b>Isi <b>Kode Poli BPJS</b> (misalnya 001). Kosongkan untuk unit penunjang. Bila ragu, klik <b>Referensi Poli PCare</b> untuk melihat daftar kode resmi.</li><li><b>Pilih jenis</b>Pilih <b>Jenis Unit</b>: <i>Pelayanan</i> atau <i>Penunjang</i>. Pilih juga <b>Jenis Poli</b>: <i>Poli Sakit</i> atau <i>Poli Sehat</i>.</li><li><b>Pilih gudang</b>Pilih <b>Gudang</b> asal obat poli ini.</li><li><b>Simpan</b>Klik <b>Simpan &amp; Tutup</b>.</li></ol>
+        <figure><img src="../assets/img/poli.png" alt="Daftar poli dan unit" width="1440" height="440" loading="lazy"><figcaption>Daftar Poli &amp; Unit beserta awalan antrean, kode BPJS, dan gudangnya.</figcaption></figure><figure><img src="../assets/img/poli-form.png" alt="Formulir poli baru" width="680" height="560" loading="lazy" style="max-width:560px;margin-inline:auto"><figcaption>Formulir poli atau unit baru.</figcaption></figure>
+        <h2>Isian formulir</h2>
+        <table><thead><tr><th>Isian</th><th>Keterangan</th></tr></thead><tbody><tr><td>Nama Poli / Unit *</td><td>Nama yang tampil di pendaftaran dan antrean</td></tr><tr><td>Awalan Nomor Antrean *</td><td>Satu huruf; sebaiknya berbeda untuk tiap poli</td></tr><tr><td>Kode Poli BPJS</td><td>Diperlukan untuk bridging BPJS; kosongkan untuk unit penunjang</td></tr><tr><td>ID Location SatuSehat</td><td>Terisi otomatis saat sinkronisasi SatuSehat</td></tr><tr><td>Jenis Unit *</td><td>Pelayanan atau Penunjang</td></tr><tr><td>Jenis Poli</td><td>Poli Sakit atau Poli Sehat</td></tr><tr><td>Gudang</td><td>Gudang asal obat untuk poli ini</td></tr></tbody></table>
+<div class="catatan awas"><b aria-hidden="true">⚠️</b><p>Poli yang sudah dipakai nakes, jadwal, atau kunjungan tidak bisa dihapus, hanya dinonaktifkan.</p></div>
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

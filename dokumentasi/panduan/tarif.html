@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tindakan dan Tarif — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/tarif.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Data Master / Tindakan dan Tarif</p>
+        <h1>Tindakan dan Tarif</h1>
+        <p class="lead">Daftar layanan beserta tarifnya, dipakai kasir untuk membuat tagihan.</p>
+
+        <p>Setiap layanan yang ditagihkan (pendaftaran, pemeriksaan, tindakan, laboratorium) perlu ada di sini beserta tarifnya.</p>
+        <ol class="langkah"><li><b>Buka Master Tindakan</b>Buka <b>Menu Aplikasi → Konfigurasi</b> → <b>Master Tindakan</b>.</li><li><b>Tambah tindakan</b>Klik <b>Tambah Data</b>.</li><li><b>Isi kode dan nama</b>Isi <b>Kode</b> (misalnya TM-014) dan <b>Nama Tindakan</b>. <b>Kode ICD-9-CM</b> diisi bila tindakan memiliki padanan kode.</li><li><b>Pilih kategori</b>Pilih <b>Kategori</b>: <i>Pendaftaran</i>, <i>Pemeriksaan</i>, <i>Tindakan</i>, atau <i>Laboratorium</i>.</li><li><b>Isi tarif</b>Isi <b>Tarif (Rp)</b>, lalu klik <b>Simpan &amp; Tutup</b>.</li></ol>
+        <figure><img src="../assets/img/tarif.png" alt="Daftar tindakan dan tarif" width="1440" height="860" loading="lazy"><figcaption>Daftar tindakan beserta tarif dan statusnya.</figcaption></figure><figure><img src="../assets/img/tarif-form.png" alt="Formulir tindakan baru" width="680" height="490" loading="lazy" style="max-width:560px;margin-inline:auto"><figcaption>Formulir tindakan baru.</figcaption></figure><div class="catatan awas"><b aria-hidden="true">⚠️</b><p>Tindakan yang sudah dipakai di tagihan tidak dihapus, hanya diarsipkan. Tindakan yang diarsipkan tidak muncul lagi sebagai pilihan baru, tetapi riwayat tagihan lama tetap utuh.</p></div><div class="catatan tip"><b aria-hidden="true">💡</b><p>Periksa kembali tarif sebelum disimpan; kode tindakan tidak perlu sama dengan kode BPJS.</p></div>
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

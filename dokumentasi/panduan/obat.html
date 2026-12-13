@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obat dan BHP — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/obat.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Data Master / Obat dan BHP</p>
+        <h1>Obat dan BHP</h1>
+        <p class="lead">Daftar obat dan bahan habis pakai (BHP) beserta satuan dan stok minimumnya.</p>
+
+        <p>Data obat dikelola dari modul <b>Farmasi &amp; Stok</b>. Stok masuk dan keluar dicatat melalui penerimaan barang, distribusi, dan stock opname.</p>
+        <ol class="langkah"><li><b>Buka Data Obat</b>Buka <b>Menu Aplikasi → Farmasi &amp; Stok → Data Obat</b>. Tab <i>Semua / Obat / BHP</i> menyaring daftar.</li><li><b>Tambah data</b>Klik <b>Tambah Data</b>. Bila memakai kode PCare, klik <b>Referensi Obat PCare</b> untuk melihat daftarnya.</li><li><b>Isi kode dan nama</b>Isi <b>Kode Barang</b>, <b>Nama Obat / BHP</b>, dan <b>Kode KFA Kemenkes</b> (opsional, dipakai untuk SatuSehat).</li><li><b>Pilih bentuk dan tipe</b>Pilih <b>Bentuk Sediaan</b> (Tablet, Kapsul, Sirup, Salep, Injeksi, BHP) dan <b>Tipe</b> (Obat atau BHP).</li><li><b>Isi satuan</b>Pilih <b>Satuan Terbesar</b> (misalnya Box), <b>Satuan Terkecil</b> (misalnya Tablet), dan <b>Isi</b>: jumlah satuan terkecil dalam satu satuan terbesar.</li><li><b>Isi stok minimum</b>Isi <b>Stok Minimum</b> dalam satuan terkecil, lalu klik <b>Simpan &amp; Tutup</b>.</li></ol>
+        <figure><img src="../assets/img/obat.png" alt="Daftar obat dan BHP" width="1440" height="860" loading="lazy"><figcaption>Daftar Obat &amp; BHP.</figcaption></figure><figure><img src="../assets/img/obat-form.png" alt="Formulir obat baru" width="680" height="720" loading="lazy" style="max-width:560px;margin-inline:auto"><figcaption>Formulir obat atau BHP baru.</figcaption></figure><div class="catatan tip"><b aria-hidden="true">💡</b><p>Contoh satuan: Box berisi 10 strip, strip berisi 10 tablet. Pilih satuan terbesar Box, satuan terkecil Tablet, dan isi 100. Stok dan resep dihitung dalam satuan terkecil.</p></div>
+        <p>Cara mengubah dan menghapus: Klik <b>Tambah Data</b> untuk menambah, klik <b>nama</b> pada baris atau tombol <b>Ubah</b> untuk mengubah. Untuk menghapus, centang baris lalu klik <b>Hapus</b>. Obat yang pernah dipakai tidak dihapus, hanya diarsipkan.</p>
+
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

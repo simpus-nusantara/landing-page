@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenaga Kesehatan dan Jadwal — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/nakes.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Data Master / Tenaga Kesehatan dan Jadwal</p>
+        <h1>Tenaga Kesehatan dan Jadwal</h1>
+        <p class="lead">Mengelola data dokter, bidan, perawat, apoteker, dan analis lab, serta jadwal praktiknya.</p>
+
+        <h2>Menambah tenaga kesehatan</h2>
+        <ol class="langkah"><li><b>Buka Master Nakes</b>Buka <b>Menu Aplikasi → Konfigurasi</b> → <b>Master Nakes</b>. Tab di atas daftar menyaring berdasarkan profesi.</li><li><b>Tambah data</b>Klik <b>Tambah Data</b>.</li><li><b>Isi identitas</b>Isi <b>Nama Lengkap &amp; Gelar</b> (wajib), <b>NIK</b> 16 digit, dan <b>Kode BPJS</b> dokter/nakes bila ada.</li><li><b>Pilih profesi</b>Pilih <b>Profesi</b>: Dokter Umum, Dokter Gigi, Bidan, Perawat, Apoteker, atau Analis Lab.</li><li><b>Isi izin praktik</b>Isi <b>No. STR</b>, <b>Masa Berlaku STR</b>, dan <b>No. SIP</b>. Semuanya opsional, tetapi dianjurkan.</li><li><b>Pilih poli tugas</b>Pilih <b>Poli Tugas</b>, lalu klik <b>Simpan &amp; Tutup</b>.</li></ol>
+        <figure><img src="../assets/img/nakes.png" alt="Daftar tenaga kesehatan" width="1440" height="860" loading="lazy"><figcaption>Daftar tenaga kesehatan. Tombol Jadwal tersedia di setiap baris.</figcaption></figure><figure><img src="../assets/img/nakes-form.png" alt="Formulir tenaga kesehatan baru" width="680" height="640" loading="lazy" style="max-width:560px;margin-inline:auto"><figcaption>Formulir tenaga kesehatan baru.</figcaption></figure><div class="catatan tip"><b aria-hidden="true">💡</b><p><b>Export Excel</b> di atas daftar mengunduh data nakes. Kode IHS SatuSehat tidak perlu diisi manual; terisi saat sinkronisasi SatuSehat.</p></div>
+        <h2>Mengatur jadwal praktik</h2>
+        <ol class="langkah"><li><b>Buka jadwal</b>Klik tombol <b>Jadwal</b> pada baris tenaga kesehatan.</li><li><b>Tambah poli</b>Klik <b>Tambah Jadwal Poli</b> lalu pilih poli tempat nakes praktik.</li><li><b>Atur sesi</b>Untuk setiap poli, atur <b>hari</b>, <b>jam mulai</b>, <b>jam selesai</b>, dan <b>kuota</b> pasien per sesi. Kuota 0 berarti tanpa batas. Perubahan tersimpan otomatis. Tombol <b>Hapus</b> pada sesi atau <b>Hapus Poli</b> menghapus jadwalnya.</li><li><b>Sinkronisasi BPJS</b>Bila bridging BPJS aktif, klik <b>Sinkronisasi BPJS</b> untuk menyamakan jadwal dengan HFIS.</li></ol>
+        <figure><img src="../assets/img/jadwal.png" alt="Halaman jadwal praktik" width="1440" height="400" loading="lazy"><figcaption>Halaman jadwal praktik. Panel di kanan menampilkan profil singkat nakes.</figcaption></figure>
+        <p>Jadwal dipakai pada pendaftaran untuk menentukan dokter yang tersedia, dan untuk Antrean Online BPJS.</p>
+        <p>Cara mengubah dan menghapus data nakes: Klik <b>Tambah Data</b> untuk menambah, klik <b>nama</b> pada baris atau tombol <b>Ubah</b> untuk mengubah. Untuk menghapus, centang baris lalu klik <b>Hapus</b>.</p>
+
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

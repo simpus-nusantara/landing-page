@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokumentasi SIMPUS Nusantara</title>
+  <meta name="description" content="Panduan penggunaan SIMPUS Nusantara: pendaftaran, antrean, pemeriksaan, laboratorium, farmasi, kasir, laporan, dan integrasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="assets/docs.css">
+</head>
+<body data-root="." data-halaman="index.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+
+  <main id="utama">
+    <section class="hero">
+      <div class="hero-isi">
+        <div>
+          <span class="pil">Panduan penggunaan · Open source</span>
+          <h1>Belajar memakai <em>SIMPUS Nusantara</em> langkah demi langkah.</h1>
+          <p class="lead">Dari mendaftarkan pasien sampai laporan ke Dinas Kesehatan. Pilih peran Anda, ikuti alurnya, dan coba langsung di server demo.</p>
+          <div class="tombol">
+            <a class="btn btn-utama" href="panduan/memulai.html">Mulai dari sini →</a>
+            <a class="btn btn-garis" href="http://103.219.251.105:8090/login" target="_blank" rel="noopener">Coba demo</a>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/img/semua-layar.png" alt="SIMPUS Nusantara di HP, laptop, dan tablet" width="1671" height="941">
+        </figure>
+      </div>
+    </section>
+
+    <section class="bagian" aria-labelledby="h-peran">
+      <h2 id="h-peran">Mulai dari peran Anda</h2>
+      <p>Setiap peran hanya melihat modul yang menjadi tugasnya. Pilih yang paling sesuai.</p>
+      <div class="kartu-grid">
+        <a class="kartu" href="panduan/memulai.html"><div class="ik" aria-hidden="true">👋</div><h3>Pengguna baru</h3><p>Cara masuk, mengenal menu aplikasi, dan akun demo.</p></a>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">🧾</div><h3>Petugas loket</h3><p>Mendaftarkan pasien dan kunjungan, memanggil antrean.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">🩺</div><h3>Perawat dan dokter</h3><p>Asesmen, pemeriksaan, diagnosa, tindakan, dan resep.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">🧪</div><h3>Petugas lab</h3><p>Menerima permintaan, mengisi hasil, dan mencetak.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">💊</div><h3>Apoteker</h3><p>Resep masuk, penyerahan obat, dan stok.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">💳</div><h3>Kasir</h3><p>Tagihan, pembayaran, dan kwitansi.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">📊</div><h3>Kepala puskesmas</h3><p>Laporan Permenkes 31/2019 dan rekap bulanan.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">⚙️</div><h3>Admin</h3><p>Master data, pengguna, BPJS, dan SatuSehat.</p></div>
+      </div>
+    </section>
+
+    <section class="bagian" aria-labelledby="h-alur">
+      <h2 id="h-alur">Alur pelayanan pasien</h2>
+      <p>Satu kunjungan melewati tahap-tahap berikut. Pasien umum dengan tagihan lebih dari nol melewati kasir; lainnya langsung selesai.</p>
+      <div class="alur">
+        <div class="tahap"><b>Pendaftaran</b><span>Loket</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Asesmen</b><span>Perawat</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Pemeriksaan</b><span>Dokter</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Laboratorium</b><span>Bila ada order</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Farmasi</b><span>Bila ada resep</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Kasir</b><span>Pasien umum</span></div><span class="panah" aria-hidden="true">→</span>
+        <div class="tahap"><b>Selesai</b><span>Masuk laporan</span></div>
+      </div>
+    </section>
+
+    <section class="bagian" aria-labelledby="h-topik">
+      <h2 id="h-topik">Topik lain</h2>
+      <p>Laporan, integrasi, dan pengaturan.</p>
+      <div class="kartu-grid">
+        <div class="kartu mati"><div class="ik" aria-hidden="true">📑</div><h3>Laporan Permenkes 31/2019</h3><p>Data dasar, rekap bulanan, dan formulir program.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">🔗</div><h3>Bridging BPJS</h3><p>Cek peserta, referensi PCare, dan jadwal dokter.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">🏥</div><h3>Integrasi SatuSehat</h3><p>Pengiriman FHIR dan pemantauan statusnya.</p></div>
+        <div class="kartu mati"><div class="ik" aria-hidden="true">❓</div><h3>FAQ dan glosarium</h3><p>Pertanyaan umum dan arti istilah.</p></div>
+      </div>
+    </section>
+
+    <aside class="bantuan" aria-label="Bantuan">
+      <div>
+        <h2>Menemukan kekurangan di dokumentasi?</h2>
+        <p>Proyek ini terbuka. Kirim issue atau pull request ke repositori kami, dokumentasi ikut berkembang bersama aplikasinya.</p>
+      </div>
+      <a class="btn" href="https://github.com/simpus-nusantara/simpus-nusantara" target="_blank" rel="noopener">Buka GitHub</a>
+    </aside>
+  </main>
+
+  <footer class="kaki">
+    <div><span>SIMPUS Nusantara · Proyek open source berlisensi AGPL-3.0</span><span><a href="http://103.219.251.105:8090/login" target="_blank" rel="noopener">Demo</a> · <a href="https://github.com/simpus-nusantara/simpus-nusantara" target="_blank" rel="noopener">GitHub</a></span></div>
+  </footer>
+  <script src="assets/docs.js"></script>
+</body>
+</html>

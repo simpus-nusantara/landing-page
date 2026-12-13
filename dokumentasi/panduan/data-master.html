@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ikhtisar Data Master — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/data-master.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Data Master / Ikhtisar Data Master</p>
+        <h1>Ikhtisar Data Master</h1>
+        <p class="lead">Data master adalah data dasar yang dipakai di seluruh pelayanan. Isi sekali di awal, lalu rawat bila ada perubahan.</p>
+
+        <p>Sebelum pendaftaran dan pemeriksaan bisa berjalan, puskesmas perlu menyiapkan data dasarnya. Semua pengaturan ini dilakukan oleh peran <b>Admin Puskesmas</b>. Data tersimpan per puskesmas, sehingga puskesmas lain tidak melihat atau mengubah data Anda.</p>
+        <h2>Urutan pengisian yang disarankan</h2>
+        <p>Urutan di bawah mencegah Anda tersangkut karena sebuah isian meminta data yang belum ada. Misalnya, poli membutuhkan gudang, dan tenaga kesehatan membutuhkan poli.</p>
+        <ol class="langkah">
+          <li><b><a href="puskesmas.html">Identitas puskesmas</a></b>Nama, kode, alamat, kontak, zona waktu, dan logo untuk kop cetakan.</li>
+          <li><b><a href="gudang.html">Gudang</a></b>Tempat stok obat disimpan. Minimal satu gudang.</li>
+          <li><b><a href="poli.html">Poli dan unit</a></b>Poli pelayanan dan unit penunjang. Setiap poli dihubungkan ke satu gudang.</li>
+          <li><b><a href="nakes.html">Tenaga kesehatan dan jadwal</a></b>Dokter, bidan, perawat, apoteker, dan analis lab, beserta jadwal praktik.</li>
+          <li><b><a href="tarif.html">Tindakan dan tarif</a></b>Daftar layanan yang ditagihkan di kasir.</li>
+          <li><b><a href="obat.html">Obat dan BHP</a></b>Daftar barang farmasi dan stok minimumnya.</li>
+          <li><b><a href="lab-master.html">Tindakan laboratorium</a></b>Pilih tindakan dari katalog nasional atau tambah manual.</li>
+          <li><b><a href="pengguna.html">Pengguna</a></b>Akun untuk setiap petugas, lengkap dengan perannya.</li>
+        </ol>
+        <h2>Lokasi menu</h2>
+        <table><thead><tr><th>Data</th><th>Menu</th></tr></thead><tbody><tr><td>Identitas puskesmas</td><td>Konfigurasi → Pengaturan → Pengaturan Umum</td></tr><tr><td>Poli dan unit</td><td>Konfigurasi → Master Poli</td></tr><tr><td>Tenaga kesehatan dan jadwal</td><td>Konfigurasi → Master Nakes</td></tr><tr><td>Tindakan dan tarif</td><td>Konfigurasi → Master Tindakan</td></tr><tr><td>Pengguna</td><td>Konfigurasi → Pengguna &amp; Peran</td></tr><tr><td>Obat dan gudang</td><td>Farmasi &amp; Stok → Data Obat / Master Gudang</td></tr><tr><td>Tindakan laboratorium</td><td>Laboratorium → Master Tindakan Lab</td></tr></tbody></table>
+        <h2>Cara kerja semua daftar master</h2>
+        <p>Hampir semua daftar master memakai pola yang sama, sehingga cukup dipelajari sekali.</p>
+        <ul>
+          <li><b>Tambah Data</b> membuka formulir dalam jendela. Pilih <b>Simpan &amp; Tutup</b>, atau <b>Simpan &amp; Tambah Lagi</b> bila ada banyak data yang diisi berurutan.</li>
+          <li>Kolom bertanda <span style="color:#c62828">*</span> wajib diisi.</li>
+          <li>Kolom <b>Cari</b> di kanan atas menyaring daftar; klik judul kolom untuk mengurutkan.</li>
+          <li>Data yang sudah dipakai (misalnya poli yang punya kunjungan) <b>tidak dihapus</b>, hanya <b>dinonaktifkan</b> supaya riwayat tetap utuh.</li>
+        </ul>
+<div class="catatan tip"><b aria-hidden="true">💡</b><p>Mengisi data awal tidak perlu sekaligus. Isi poli, nakes, dan tarif lebih dulu; obat dan laboratorium bisa menyusul sebelum modulnya dipakai.</p></div>
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

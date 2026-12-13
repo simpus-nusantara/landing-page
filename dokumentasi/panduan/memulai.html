@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memulai — Dokumentasi SIMPUS Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script>try{var t=localStorage.getItem('tema-docs')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t}catch(e){}</script>
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body data-root=".." data-halaman="panduan/memulai.html">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+  <header id="header"></header>
+  <div class="tata">
+    <nav id="side" class="side"></nav>
+    <main class="isi" id="utama">
+      <article class="artikel">
+        <p class="jejak"><a href="../index.html">Dokumentasi</a> / Memulai</p>
+        <h1>Memulai</h1>
+        <p class="lead">Cara masuk ke SIMPUS Nusantara, mengenal menu aplikasi, dan mencoba lewat akun demo.</p>
+
+        <h2>Masuk ke aplikasi</h2>
+        <ol class="langkah">
+          <li><b>Buka halaman login</b>Buka alamat aplikasi puskesmas Anda. Untuk mencoba, gunakan <a href="http://103.219.251.105:8090/login" target="_blank" rel="noopener">server demo</a>.</li>
+          <li><b>Isi email dan password</b>Login memakai <b>email</b>, bukan username. Contoh akun demo ada di bawah.</li>
+          <li><b>Pilih aplikasi</b>Setelah masuk, Anda tiba di halaman <i>Menu Aplikasi</i>. Ketuk modul yang ingin dibuka.</li>
+        </ol>
+
+        <div class="catatan awas"><b aria-hidden="true">⚠️</b><p><b>Akun terkunci.</b> Salah memasukkan password 5 kali menguncikan akun selama 15 menit. Sesi login berakhir otomatis setelah 30 menit tidak aktif.</p></div>
+
+        <h2>Akun demo</h2>
+        <p>Server demo berisi data fiktif. Gunakan akun berikut sesuai peran yang ingin dicoba.</p>
+        <table>
+          <thead><tr><th>Peran</th><th>Email</th><th>Password</th></tr></thead>
+          <tbody>
+            <tr><td>Admin</td><td><code>admin@simpus.test</code></td><td><code>admin123</code></td></tr>
+            <tr><td>Loket</td><td><code>loket1@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Perawat</td><td><code>sari.b@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Dokter</td><td><code>rina.k@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Laboratorium</td><td><code>lab1@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Apotek</td><td><code>dian.a@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Kasir</td><td><code>kasir1@simpus.test</code></td><td><code>simpus123</code></td></tr>
+            <tr><td>Kepala Puskesmas</td><td><code>kepala1@simpus.test</code></td><td><code>simpus123</code></td></tr>
+          </tbody>
+        </table>
+        <div class="catatan bahaya"><b aria-hidden="true">🚫</b><p><b>Jangan memasukkan data pasien asli</b> ke server demo. Datanya bisa dilihat dan diubah siapa saja yang memakai akun di atas.</p></div>
+
+        <h2>Mengenal menu aplikasi</h2>
+        <p>Halaman <i>Menu Aplikasi</i> menampilkan ikon modul sesuai peran Anda. Kolom pencarian di atas membantu menemukan modul dengan cepat. Di setiap modul, bilah atas berisi menu modul itu, nama puskesmas, dan menu pengguna untuk membuka <b>Profil Saya</b> atau <b>Keluar</b>.</p>
+        <figure>
+          <img src="../assets/img/semua-layar.png" alt="Tampilan Pendaftaran dan Kunjungan di HP, laptop, dan tablet" width="1671" height="941" loading="lazy">
+          <figcaption>Tampilan modul Pendaftaran &amp; Kunjungan di HP, laptop, dan tablet. Ukuran layar menyesuaikan.</figcaption>
+        </figure>
+
+        <h3>Modul yang tersedia</h3>
+        <table>
+          <thead><tr><th>Modul</th><th>Untuk apa</th></tr></thead>
+          <tbody>
+            <tr><td>Pendaftaran &amp; Kunjungan</td><td>Data pasien, registrasi, dan daftar kunjungan</td></tr>
+            <tr><td>Antrean Poli</td><td>Antrean per poli dan asesmen awal</td></tr>
+            <tr><td>Pemeriksaan</td><td>Pemeriksaan dokter, diagnosa, tindakan, resep</td></tr>
+            <tr><td>Laboratorium</td><td>Permintaan dan hasil lab</td></tr>
+            <tr><td>Farmasi &amp; Stok</td><td>Resep masuk, obat, gudang</td></tr>
+            <tr><td>Kasir</td><td>Pembayaran dan kwitansi</td></tr>
+            <tr><td>Laporan</td><td>Laporan Permenkes 31/2019</td></tr>
+            <tr><td>Layar Antrean</td><td>Tampilan antrean di ruang tunggu</td></tr>
+            <tr><td>Konfigurasi</td><td>Puskesmas, poli, nakes, tarif, pengguna, integrasi</td></tr>
+          </tbody>
+        </table>
+
+        <div class="catatan tip"><b aria-hidden="true">💡</b><p>Tekan <kbd>/</kbd> di dokumentasi ini untuk mencari topik dengan cepat.</p></div>
+
+        <h2>Langkah berikutnya</h2>
+        <p>Halaman panduan per peran sedang disusun. Lihat daftarnya di menu samping; halaman yang belum siap ditandai <i>Segera</i>.</p>
+
+        <div id="sebelum-sesudah"></div>
+        <p class="umpan">Ada yang kurang jelas? <a href="https://github.com/simpus-nusantara/simpus-nusantara/issues" target="_blank" rel="noopener">Beri tahu kami di GitHub</a>.</p>
+      </article>
+    </main>
+    <aside id="toc" class="toc" aria-label="Di halaman ini"></aside>
+  </div>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

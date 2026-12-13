@@ -110,6 +110,8 @@ p { margin: 0; }
   display: flex; align-items: center; justify-content: center; flex: none;
 }
 
+.brand { white-space: nowrap; flex-shrink: 0; }
+.site-nav a { white-space: nowrap; }
 .site-nav { display: flex; align-items: center; gap: 24px; font-size: 15px; font-weight: 500; }
 .site-nav a:not(.btn) { color: #3A4D4A; text-decoration: none; padding: 8px 0; }
 .site-nav a:not(.btn):hover, .site-nav a.active { color: var(--brand); }
@@ -382,14 +384,14 @@ p { margin: 0; }
 
 /* Laptop kecil */
 @media (max-width: 1100px) {
-  .site-nav { gap: 18px; font-size: 14px; }
+  .site-nav { gap: 14px; font-size: 14px; }
+  .site-nav .btn { padding-inline: 16px; }
+  .brand { font-size: 18px; }
   .grid-4, .compliance-items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Tablet: menu jadi hamburger */
-@media (max-width: 960px) {
-  :root { --section-y: 72px; --pad-x: 24px; }
-
+/* Menu jadi hamburger sebelum link terlalu sempit */
+@media (max-width: 1060px) {
   .nav-toggle { display: flex; }
   .site-nav {
     position: absolute; top: var(--header-h); left: 0; right: 0;
@@ -403,6 +405,13 @@ p { margin: 0; }
   .site-nav a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--line-2); }
   .site-nav a.active { box-shadow: none; }
   .nav-cta { margin-top: 16px; }
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  :root { --section-y: 72px; --pad-x: 24px; }
+
+
 
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plans { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; }
